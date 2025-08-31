@@ -1,0 +1,38 @@
+body {
+  background-color: rgb(216, 254, 216);
+  text-align: center;
+}
+
+#mybutton {
+  padding: 10px 20px;
+  background-color: rgb(65, 101, 65);
+  color: beige;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  border-radius: 30px;
+  border-color: rgb(65, 101, 65);
+  border-style: solid;
+  border-width: 1.5px;
+  transition: background-color 0.15, color 0.15;
+}
+
+#mybutton:active {
+  color: rgb(65, 101, 65);
+  background-color: beige;
+}
+
+#mylabel {
+  font-size: 10em;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: rgb(65, 101, 65);
+}
+
+.title {
+  margin-top: 150px;
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: rgb(65, 101, 65);
+}
