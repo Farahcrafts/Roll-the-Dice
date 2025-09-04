@@ -4,6 +4,9 @@ A simple web app where players can roll a dice and get random results.
 Built with HTML, CSS, and JavaScript.
 
 ---
+## Link to the website
+
+https://farahcrafts.github.io/Roll-the-Dice/
 
 ## ✨ Features
 - Click a button to roll the dice
